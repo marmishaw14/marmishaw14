@@ -6,7 +6,7 @@ I'm also exploring full-stack observability and gaining more experience with Dev
 
 Incoming Winter 2027 SWE Co-op @ Manitoba Liquor & Lotteries Corporation
 
-prev. IT Business Analyst Summer Student @ Manitoba Liquor & Lotteries Corporation
+prev. IT Business Analyst Intern @ Manitoba Liquor & Lotteries Corporation
 
 ## Digital Presence
 <a href="https://www.linkedin.com/in/mccauley-armishaw/">LinkedIn</a>
